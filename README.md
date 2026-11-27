@@ -79,7 +79,8 @@ Umbral de alerta: diferencia superior a 20 puntos porcentuales, condicionada a q
 - Facilitar decisiones basadas en evidencias.
 - Promover procesos de selección más transparentes y equitativos.
 
-
+## Conclusiones:
+Los resultados justifican una auditoría más profunda para investigar posibles sesgos en la contratación. Sin embargo, esta diferencia constituye una señal de alerta y no una prueba definitiva de discriminación.
 
 ---
 
